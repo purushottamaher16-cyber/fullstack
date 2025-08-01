@@ -1,0 +1,155 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html.body{
+    height:100%;
+    width:100%;
+}
+.navbar{
+    height: 50px;
+    width: 100%;
+    background-color: rgb(175, 175, 204);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-right: 30px;
+    padding-left: 900px;
+    gap: 20px;
+    font-size: 19px;
+
+}
+
+.nav a{
+    text-decoration: none;
+    padding: 15px 0px;
+    color: aqua;
+}
+.Hod{
+    height: 400px;
+    width: 200px;
+    background-color: brown;
+    position: absolute;
+    top: 40px;
+    right: 250;
+    display: none;
+
+}
+#help:hover + .Hod{
+    display: block;
+
+}
+.Hod:hover{
+    display: block;
+}
+.data{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding-left: 20px;
+    gap: 20px;
+    flex-direction: column;
+}
+.navbar1{
+     height: 50px;
+    width: 100%;
+    background-color: rgb(122, 122, 134);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-right: 100px;
+    gap: 10px;
+    font-size: ;
+}
+.nav a{
+    text-decoration:none ;
+    padding: 20px 0px;
+    color: blue;
+}
+.Hod1{
+    height: 400px;
+    width: 1500px;
+    background-color: blueviolet;
+    display: flex;
+    position: absolute;
+    top: 100px;
+    display: none;
+
+}
+
+.data-container{
+    height: 90%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+#New:hover + .Hod1{
+    display: block;
+}
+.Hod1:hover{
+    display: block;
+}
+.data1{
+    height: 100%;
+    width: 10%;          
+    flex-direction: column;
+    background-color: aqua;
+
+}
+.data2{
+    height: 100%;
+    width: 10%;
+     background-color: aquamarine;
+
+}
+.data3{
+    height: 100%;
+    width: 10%;
+    background-color: rgb(150, 37, 37);
+}
+.data4{
+    height: 100%;
+    width: 10%;
+    background-color: blanchedalmond;
+}
+.Hod2{
+    height: 400px;
+    width: 1500px;
+    background-color: orange;
+    display: flex;
+    position: absolute;
+    top: 100px;
+    display: none;
+}
+.data1-container{
+    height: 100%;
+    width: 100%;
+    background-color: blueviolet;
+    display: flex;
+}
+#Men:hover + .Hod2{
+    display: block;
+}
+.Hod2:hover{
+    display: block;
+}
+.flex{
+    height: 100%;
+    width: 50%;
+    flex-direction: column;
+    background-color: brown;
+}
+.flax2{
+    height: 100%;
+    width: 50%;
+    background-color: blue;
+    display: flex;
+}

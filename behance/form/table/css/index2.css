@@ -1,0 +1,43 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html.body{
+    height:100%;
+    width:100%;
+}
+.navbar{
+    height: 70px;
+    width: 100%;
+    background-color: blue;
+    display: flex;
+}
+.logo{
+    height:100%;
+    width:20%;
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container{
+    height:100%;
+    width: 60%;
+    background-color: blue;
+    display:flex ;
+    align-items:center;
+    justify-content: center;
+    gap: 30px;
+
+}
+.flex{
+    height: 100%;
+    width: 20%;
+    background-color: blanchedalmond;
+    display:flex ;
+    align-items:center;
+    justify-content:center ;
+}

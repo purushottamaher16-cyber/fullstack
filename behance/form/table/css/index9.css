@@ -1,0 +1,465 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html.body{
+    height:100%;
+    width:100%;
+}
+.navbar{
+    height: 50px;
+    width: 100%;
+    background-color: rgb(244, 24, 97);
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 90px;
+    padding-top: px;
+    gap: 10px;
+    font-size: 20px;
+}
+.navbar a{
+    height: 50px;
+    text-decoration: none;
+    padding: 15px 0px;
+   /*background-color: rgb(146, 90, 90);*/
+}
+.hide{
+    height: 320px;
+    width: 250px;
+    background-color: rgb(199, 28, 28);
+    position:absolute;
+    top: 50px;
+    right: 250px;
+    display:none;
+    gap: 10px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px black;
+}
+.data{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding-left: 20px;
+    gap: 10px;
+    flex-direction: column;
+    background-color: white;
+}
+#help:hover + .hide{
+    display: flex;
+}
+.hide:hover{
+    display: flex;
+}
+.navbar1{
+    height: 60px;
+    width: 100%;
+    background-color: rgb(33, 171, 150);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 50px;
+}
+.navbar1 a{
+    height: 60px;
+    text-decoration: none;
+    background-color: rgb(104, 24, 178);
+    padding: 10px 0px;
+}
+.navbar1 h3{
+    padding: 20px;
+    left: 30px;
+   /* background-color: blue;*/
+}
+.Div1 h4{
+    padding-top: 40px;
+}
+.Div2 h4{
+    padding-top: 40px;
+
+}
+.Div3 h4{
+    padding-top: 40px;
+}
+.Div4 h4{
+    padding-top: 40px;
+}
+.hide1{
+    height: 400px;
+    width: 160%;
+    background-color: rgb(25, 152, 131);
+    position: absolute;
+    top: 110px;
+    display: none;
+}
+.data-container{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 600px;
+}
+
+#featur:hover + .hide1{
+    display: block;
+}
+.hide1:hover{
+    display: block;
+}
+.Div1{
+    height: 100%;
+    width: 15%;
+    background-color: white;
+    flex-direction: column;
+    padding-left: 20px;
+}
+
+.Div2{
+    height: 100%;
+    width: 15%;
+    background-color: rgb(227, 206, 210);
+    left: 20px;
+}
+.Div3{
+    height: 100%;
+    width: 15%;
+    background-color: rgb(198, 181, 184);
+}
+.Div4{
+    height: 100%;
+    width: 15%;
+    background-color: rgb(193, 112, 12);
+}
+
+
+.hide2{
+    height: 470px;
+    width: 100%;
+    display:none ;
+    background-color: lightseagreen;
+    position: absolute;
+    top: 100px;
+
+}
+.data-container2{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+#Men:hover + .hide2{
+    display: block;
+}
+.hide2:hover{
+    display: block;
+}
+.Div5{
+    height: 100%;
+    width: 15%;
+    background-color: rgb(172, 172, 172);
+    flex-direction: column;
+    padding-left: 40px;
+}
+.Div5 h4{
+    padding-top: 30px;
+} 
+.Div6{
+    height: 100%;
+    width: 15%;
+    background-color: magenta;
+}
+.Div6 h4{
+    padding-top: 30px;
+}
+.Div7{
+    height: 100%;
+    width: 15%;
+    background-color: rgb(207, 177, 27);
+}
+.Div7 h4{
+    padding-top: 30px;
+}
+.Div8{
+    height: 100%;
+    width: 15%;
+    background-color: tomato;
+}
+.Div8{
+    padding-top: 30px;
+}
+.Div9{
+    height: 100%;
+    width: 10%;
+    background-color: darkgray;
+}
+.Div9 h4{
+    padding-top: 30px;
+}
+.hide3{
+    height: 450px;
+    width: 100%;
+    background-color: rgb(32, 211, 211);
+    position: absolute;
+    display:none ;
+    top: 100px; 
+}
+.data-container3{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+#Women:hover + .hide3{
+    display: block;
+}
+.hide3:hover{
+    display: block;
+}
+.Div10{
+    height: 100%;
+    width: 15%;
+    background-color: goldenrod;
+    padding-left: 30px; 
+
+}
+.Div10{
+    padding-top: 30px;
+}
+.Div11{
+    height: 100%;
+    width: 15%;
+    background-color: yellow;
+
+}
+.Div11 h4{
+    padding-top: 30px;
+}
+.Div12{
+    height: 100%;
+    width: 15%;
+    background-color: lightskyblue;
+}
+.Div12 h4{
+    padding-top: 30px;
+}
+.Div13{
+    height: 100%;
+    width: 15%;
+    background-color: tomato;
+}
+.Div13 h4{
+    padding-top: 30px;
+}
+.Div14{
+    height: 100%;
+    width: 10%;
+    background-color: blueviolet;
+}
+.Div14 h4{
+    padding-top: 30px;
+}
+.s1{
+    height: 400px;
+    width: 100%;
+    background-color: rgb(32, 211, 211);
+    position: absolute;
+    top: 100px;
+    display: none;
+}
+.data-container5{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#Kide:hover + .s1{
+    display: block;
+}
+.si:hover{
+    display: block;
+}
+.asd{
+    height: 100%;
+    width: 15%;
+    background-color: goldenrod;
+    padding-left: 30px;
+    flex-direction: column;
+}
+.asd{
+    padding-top: 30px;
+}
+.asd1{
+    height: 100%;
+    width: 15%;
+    background-color: rgb(75, 32, 218);
+    padding-left: 30px; 
+}
+.asd1{
+    padding-top: 30px;
+}
+.asd2{
+    height: 100%;
+    width: 15%;
+    background-color: rgb(49, 185, 78);
+    padding-left: 30px; 
+}
+.asd2{
+    padding-top: 30px;
+}
+.asd3{
+    height: 100%;
+    width: 18%;
+    background-color: rgb(109, 7, 28);
+    padding-left: 30px; 
+}
+.asd3{
+    padding-top: 30px;
+}    
+.asd4{
+    height: 100%;
+    width: 20%;
+    background-color: goldenrod;
+    padding-left: 30px; 
+}
+.asd4{
+    padding-top: 30px;
+}
+.s2{
+    height: 300px;
+    width: 100%;
+    background-color: rgb(32, 211, 211);
+    position: absolute;
+    display: none;
+    top: 100px;
+}
+.data-container6{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#Sale:hover + .s2{
+    display: block;
+}
+.s2:hover{
+    display: block;
+}
+.asd5{
+    height: 100%;
+    width: 15%;
+    background-color: goldenrod;
+    padding-left: 30px;
+    flex-direction: column;
+}
+.asd5{
+    padding-top: 30px;
+}
+.asd6{
+    height: 100%;
+    width: 20%;
+    background-color: rgb(75, 32, 218);
+    padding-left: 30px; 
+}
+.asd6{
+    padding-top: 30px;
+}
+.asd7{
+    height: 100%;
+    width: 20%;
+    background-color: rgb(49, 185, 78);
+    padding-left: 30px; 
+}
+.asd7{
+    padding-top: 30px;
+}
+.asd8{
+    height: 100%;
+    width: 20%;
+    background-color: rgb(109, 7, 28);
+    padding-left: 30px; 
+}
+.asd8{
+    padding-top: 30px;
+}    
+.asd9{
+    height: 100%;
+    width: 10%;
+    background-color: goldenrod;
+    padding-left: 30px; 
+}
+.asd9{
+    padding-top: 30px;
+}
+.navbar11{
+    height: 70px;
+    width: 100%;
+    background-color: blueviolet;
+    padding-left: 400px;
+    padding-top: 10px;
+}
+.navbar11 h4{
+    padding-left: 50px;
+}
+.navbar15{
+    height: 500px;
+    width: 100%;
+    background-color: brown;
+}
+.navbar15 img{
+    /* height: 500px; */
+    width: 100%;
+}
+.navbar16{
+    height: 290px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: rgb(152, 152, 171);
+}
+.navbar16 h1{
+    font-size: 60px;
+     font-family: "Oswald", sans-serif;
+
+}
+.btn1{
+    height: 30px;
+    width: 7%;
+    border-radius: 10px 10px 10px 10px;
+    background-color: black;
+    color: aliceblue;
+
+}
+.navbar16 h5{
+    font-size: 20px;
+    padding-right: 1100px;
+}
+.navbar17{
+    height: 400px;
+    width: 100%;
+    background-color: brown;
+    display: flex;
+}
+.main{
+    height: 100%;
+    width: 50%;
+    background-color: rgb(42, 165, 63);
+}
+.main1{
+    height: 100%;
+    width: 50%;
+    background-color: lightcoral;
+}

@@ -1,0 +1,51 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html.body{
+    height:100%;
+    width:100%;
+}
+.navbar{
+    height: 100px;
+    width: 100%;
+    /* background-color:red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo{
+    height: 100%;
+    width: 100%;
+    /* background-color:pink; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+}
+.main
+{
+    height: 200px;
+    width: 100%;
+    background-color:;
+}
+.flex{
+    height: 100px;
+    width: 100%;
+    background-color: ;
+}
+.marion{
+    height: 100px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.blt{
+    height:40px;
+    width: 150px;
+    background-color:purple;
+    color: white;
+}

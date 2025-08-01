@@ -1,0 +1,99 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html.body{
+    height:100%;
+    width:100%;
+}
+.navbar{
+    height: 100px;
+    width: 100%;
+    background-color :aqua;
+    display: flex;
+    align-items : center;
+    justify-items: center;
+    gap: 50px;
+    padding: 1px 1px 1px 90px;
+
+}
+.log{
+    height: 100px;
+    width: 5%;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+}
+.main{
+    height: 100%;
+    width: 60%;
+    background-color: aliceblue;
+    display: flex;
+    align-items :center;
+    justify-content: center;
+    gap: 50px;
+    padding: 5px 200px 1px 10px;
+
+}
+.btn1{
+    height: 100%;
+    width: 100%;
+    padding: 1px 159px 1PX ;
+}
+.bt2{
+    height: 100%;
+    width: 21%;
+    background-color: orange;
+}
+
+.box{
+    height: 500px;
+    width: 100%;
+    background-color:white;
+    display: flex;
+}
+.left{
+    height: 100%;
+    width: 60%;
+    padding: 90px 35px 20px 70px;
+}
+.btn{
+    height: 100px;
+    width: 100%;
+    padding: 25px 1px
+}
+.flex{
+    height: 50%;
+    width: 18%;
+    background-color: orange;
+}
+.right{
+    height: 100%;
+    width: 50%;
+    background-color: rgb(220, 203, 203);
+    padding: 90px 1px 100px 180px;
+
+}
+.right1{
+    height: 300px;
+    width: 70%;
+    background-color: black;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 1px 1px 30px;
+}
+.right2{
+    height: 16%;
+    width: 88%;
+    background-color: rgb(129, 201, 201);
+}
+.right3{
+    height: 16%;
+    width: 87%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

@@ -1,0 +1,422 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html.body{
+    height:100%;
+    width:100%;
+}
+.navbar{
+    height: 100px;
+    width: 100%;
+    background-color: rgb(126, 24, 24);
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+}
+.main{
+    height: 100px;
+    width: 150%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    padding-left: 150px;
+    
+}
+.main1{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+    padding-left: 600px;
+
+}
+.bt{
+    height: 50%;
+    width: 50%;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    padding-top: 20px;
+}
+.btn{
+    height: 40%;
+    width: 40%;
+    background-color: rgb(36, 216, 36);
+    color: white;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px black;
+}
+.box{
+    height: 400px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    gap: 10px;
+}
+.left{
+    height: 100%;
+    width: 40%;
+    padding-left: 115px;
+    padding-top: 100px;
+}
+.btn1{
+    height: 30%;
+    width: 100%;
+    display: flex;
+    padding-top: 50px;
+    gap: 10px;
+}
+.btn2{
+    background-color: rgb(42, 215, 42);
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px black;
+}
+.btn3{
+    background-color: rgb(24, 219, 24);
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px;
+}
+.right img{
+    height: 400px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px black;
+}
+.navbar2{
+    height: 100px;
+    width: 1000%;
+    background-color: rgb(141, 48, 228);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.main2{
+    height: 80px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content:start ;
+    padding-left: 400px;
+}
+.box1{
+    height: 200px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    gap: 20px;
+    padding-left: 150px;
+}
+.col1{
+    height: 100%;
+    width: 26%;
+    background-color: white;
+    padding-top: 60px;
+    padding-left: 15px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px black;
+}
+.col2{
+    height: 100%;
+    width: 23%;
+    background-color: white;
+    padding-top: 60px;
+    padding-left: 10px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px black;
+}
+.col3{
+    height: 100%;
+    width: 24%;
+    background-color: white;
+    padding-top: 60px;
+    padding-left: 10px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px black;
+}
+.box2{
+    height: 200px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 20px;
+    padding-left: 150px;
+    padding-top: 10px;
+}
+.col11{
+    height: 100%;
+    width: 26%;
+    background-color: white;
+    padding-top: 60px;
+    padding-left: 10px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px black;
+}
+.col22{
+    height: 100%;
+    width: 23%;
+    background-color: white;
+    padding-top: 60px;
+    padding-left: 10px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px black;
+}
+.col33{
+    height: 100%;
+    width: 24%;
+    background-color: white;
+    border-radius: 10px;
+    padding-top: 60px;
+    padding-left: 10px;
+    box-shadow: 1px 1px 1px 1px black;
+}
+.navbar2{
+    height: 160px;
+    width: 100%;
+    background-color: white;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+.main11{
+    height: 100%;
+    width: 100%;
+    padding-left: 450px;
+    padding-top: 110px;
+}
+.md1{
+    height: 100px;
+    width: 70%;
+    background-color: white;
+    padding-left: 300px;
+}
+.box3{
+    height: 300px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.left1 img{
+    height:400px;
+    padding-top: 20px;
+    
+    /*background-color: aqua;*/
+}
+.right1{
+    height: 100%;
+    width: 55%;
+    background-color: white;
+}
+.asd{
+    padding-top: 40px;
+    padding-left: 30px;
+}
+.asd1{
+    padding: 30px;
+    padding-top: 30px;
+}
+.asd2{
+    height: 100%;
+    width: 100%;
+}
+.asd2{
+    padding-left: 30px;
+}
+.asd3{
+    height: 100%;
+    width: 100%;
+    gap: 10px;
+}
+.asd4{
+    padding-top: 10px;
+    padding-left: 20px;
+    gap: 30px;
+}
+.btn11{
+    height: 100%;
+    width: 100%;
+    padding-top: 30px;
+    padding-right: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 30px;
+}
+.btn12{
+    height: 50px;
+    width: 20%;
+    background-color:rgb(29, 242, 29);
+    padding-top: 1px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px black;
+}
+.btn13{
+    height: 50px;
+    width: 20%;
+    background-color: rgb(19, 219, 19);
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px black;
+}
+.navbar3{
+    height: 150px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.main22{
+    height: 100%;
+    width: 100%;
+    padding-top: 70px;
+    padding-left: 400px;
+}
+.box4{
+    height: 200px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.colA{
+    height: 100%;
+    width: 25%;
+    background-color: white;
+}
+.colB{
+    height: 100%;
+    width: 26%;
+    background-color: white;
+     
+}
+.colC{
+    height: 100%;
+    width: 26%;
+    background-color: white;
+}
+.node{
+    height: 400px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    padding-left: 100px;
+    gap: 10px;
+}
+.node1 img{
+    height: 100%;
+    width: 98%;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px black;
+   /* background-color: rgb(118, 118, 215);*/
+   
+}
+.node2{
+    height: 100%;
+    width: 45%;
+    background-color: white;
+    padding-top: 30px;
+    gap: 50px;
+}
+.MQ{
+    height: 150px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding-top: 40px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+.MQ1{
+    height: 100%;
+    width: 30%;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px black;
+}
+.MQ2{
+    height: 100%;
+    width: 30%;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px black;
+}
+.MQ3{
+    height: 100%;
+    width: 30%;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px black;
+
+}
+.navbar111{
+    height: 400px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 30px;
+}
+.hd1{
+    height: 100%;
+    width: 40%;
+    background-color: rgb(30, 82, 82);
+    display: 
+    align-items: flex-start
+    justify-content: flex-start;
+    padding-top: 30px;
+    padding-left:30px;
+    box-shadow: 1px 1px 1px px black;
+}
+.hd2{
+    height: 100%;
+    width: 40%;
+    background-color: rgb(29, 79, 79);
+    padding-top: 40px;
+    box-shadow: px px px px black;
+    color: white;
+}
+.h1{
+    height: 90%;
+    width: 50%;
+    background-color: white;
+    padding-left: 40PX;
+    padding-top: 10px;
+    box-shadow: 1px 1px 1px 1px black;
+    color: white;
+}
+.h2{
+    height: 100%;
+    width: 100%;
+    padding-left: px;
+}
+.h1{
+    padding-left: 10px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px black;
+}
+.dsa{
+    height: 10%;
+    width: 70%;
+    background-color: rgb(28, 232, 28);
+}
+.dsa{
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 1px black;
+}
+

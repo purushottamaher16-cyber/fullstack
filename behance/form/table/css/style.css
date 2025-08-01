@@ -1,0 +1,28 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html.body{
+    height:100%;
+    width:100%;
+}
+.card{
+    height: 300px ;
+    width: 400;
+    background-color: red;
+}
+
+.card h2{
+    color: black;
+}
+.card h3{
+    color: blue;
+}
+.card h3{
+    color: aqua;
+}
+.card h4{
+    color: brown;
+}
